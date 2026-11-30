@@ -8,3 +8,6 @@ date	rev	os	fs	cores	strategy	first_wall	first_cpu	round1_cpu	later_cpu	disk_mb	
 2026-11-23	0eb287c	Linux x86_64	btrfs (loopback)	4	plain	34.5	111.9	17.5	16.2	1155	1174
 2026-11-23	0eb287c	Linux x86_64	btrfs (loopback)	4	slot-1	14.7	39.6	23.7	23.5	301	316
 2026-11-23	0eb287c	Linux x86_64	btrfs (loopback)	4	slot-n	16.9	43.8	16.2	16.1	1437	578
+2026-11-30	4544fb2	Linux x86_64	btrfs (loopback)	4	plain	52.6	176.3	25.3	25.4	1155	1175
+2026-11-30	4544fb2	Linux x86_64	btrfs (loopback)	4	slot-1	24.1	63.6	37.2	37.2	301	316
+2026-11-30	4544fb2	Linux x86_64	btrfs (loopback)	4	slot-n	24.8	64.5	26.0	26.0	1438	579
